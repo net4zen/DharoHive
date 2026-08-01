@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-museum-dark text-museum-light font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl shadow-xl;
+  }
+  
+  .btn-primary {
+    @apply bg-museum-gold text-museum-dark px-6 py-2 rounded-full font-semibold hover:bg-yellow-500 transition-colors duration-300;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent border border-museum-gold text-museum-gold px-6 py-2 rounded-full font-semibold hover:bg-museum-gold/10 transition-colors duration-300;
+  }
+}
