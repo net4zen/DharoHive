@@ -12,8 +12,8 @@ function Loader() {
   return (
     <Html center>
       <div className="flex flex-col items-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-museum-gold mb-4"></div>
-        <span className="text-museum-gold font-bold">{progress.toFixed(2)}% loaded</span>
+        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-museum-accent mb-4"></div>
+        <span className="text-museum-accent font-bold">{progress.toFixed(2)}% loaded</span>
       </div>
     </Html>
   );
@@ -61,7 +61,7 @@ const ARViewer = () => {
   if (loading || xrChecking) {
     return (
       <div className="h-screen bg-museum-dark flex justify-center items-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-museum-gold"></div>
+        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-museum-accent"></div>
       </div>
     );
   }
@@ -83,7 +83,7 @@ const ARViewer = () => {
       </div>
       
       <div className="absolute top-20 right-6 z-10 bg-black/60 backdrop-blur p-4 rounded-xl border border-white/10 max-w-xs text-center">
-        <h2 className="text-xl font-bold text-museum-gold mb-2">AR Mode Enabled</h2>
+        <h2 className="text-xl font-bold text-museum-accent mb-2">AR Mode Enabled</h2>
         <p className="text-white/70 text-sm mb-4">Tap the "Enter AR" button below when you are ready to place the artifact in your room.</p>
       </div>
 

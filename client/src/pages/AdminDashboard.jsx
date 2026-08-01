@@ -65,7 +65,7 @@ const AdminDashboard = () => {
   };
 
   if (loading) {
-    return <div className="min-h-screen bg-museum-dark flex justify-center items-center"><div className="animate-spin rounded-full h-12 w-12 border-b-2 border-museum-gold"></div></div>;
+    return <div className="min-h-screen bg-museum-dark flex justify-center items-center"><div className="animate-spin rounded-full h-12 w-12 border-b-2 border-museum-accent"></div></div>;
   }
 
   return (
@@ -73,7 +73,7 @@ const AdminDashboard = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="flex items-center mb-8">
-          <Settings className="w-8 h-8 text-museum-gold mr-3" />
+          <Settings className="w-8 h-8 text-museum-accent mr-3" />
           <h1 className="text-3xl font-bold text-white">Admin Dashboard</h1>
         </div>
 
@@ -82,14 +82,14 @@ const AdminDashboard = () => {
           <div className="glass-card p-6 flex items-center justify-between">
             <div>
               <p className="text-white/60 text-sm font-semibold uppercase tracking-wider mb-1">Total Artifacts</p>
-              <h2 className="text-4xl font-bold text-museum-gold">{stats.total}</h2>
+              <h2 className="text-4xl font-bold text-museum-accent">{stats.total}</h2>
             </div>
             <Box className="w-12 h-12 text-white/20" />
           </div>
           <div className="glass-card p-6 flex items-center justify-between">
             <div>
               <p className="text-white/60 text-sm font-semibold uppercase tracking-wider mb-1">Featured Artifacts</p>
-              <h2 className="text-4xl font-bold text-museum-gold">{stats.featured}</h2>
+              <h2 className="text-4xl font-bold text-museum-accent">{stats.featured}</h2>
             </div>
             <Star className="w-12 h-12 text-white/20" />
           </div>
@@ -129,31 +129,31 @@ const AdminDashboard = () => {
                         <form onSubmit={handleUpdate} className="grid grid-cols-1 md:grid-cols-2 gap-4">
                           <div className="col-span-full">
                             <label className="block text-xs text-white/60 mb-1">Title</label>
-                            <input type="text" className="w-full bg-black border border-white/20 rounded p-2 text-white text-sm focus:border-museum-gold outline-none" value={editForm.title} onChange={(e) => setEditForm({...editForm, title: e.target.value})} required />
+                            <input type="text" className="w-full bg-black border border-white/20 rounded p-2 text-white text-sm focus:border-museum-accent outline-none" value={editForm.title} onChange={(e) => setEditForm({...editForm, title: e.target.value})} required />
                           </div>
                           <div className="col-span-full">
                             <label className="block text-xs text-white/60 mb-1">Description</label>
-                            <textarea className="w-full bg-black border border-white/20 rounded p-2 text-white text-sm focus:border-museum-gold outline-none h-20" value={editForm.description} onChange={(e) => setEditForm({...editForm, description: e.target.value})} required />
+                            <textarea className="w-full bg-black border border-white/20 rounded p-2 text-white text-sm focus:border-museum-accent outline-none h-20" value={editForm.description} onChange={(e) => setEditForm({...editForm, description: e.target.value})} required />
                           </div>
                           <div>
                             <label className="block text-xs text-white/60 mb-1">Category</label>
-                            <select className="w-full bg-black border border-white/20 rounded p-2 text-white text-sm focus:border-museum-gold outline-none" value={editForm.category} onChange={(e) => setEditForm({...editForm, category: e.target.value})}>
+                            <select className="w-full bg-black border border-white/20 rounded p-2 text-white text-sm focus:border-museum-accent outline-none" value={editForm.category} onChange={(e) => setEditForm({...editForm, category: e.target.value})}>
                               {categories.map(c => <option key={c} value={c}>{c}</option>)}
                             </select>
                           </div>
                           <div>
                             <label className="block text-xs text-white/60 mb-1">Era</label>
-                            <select className="w-full bg-black border border-white/20 rounded p-2 text-white text-sm focus:border-museum-gold outline-none" value={editForm.historicalPeriod} onChange={(e) => setEditForm({...editForm, historicalPeriod: e.target.value})}>
+                            <select className="w-full bg-black border border-white/20 rounded p-2 text-white text-sm focus:border-museum-accent outline-none" value={editForm.historicalPeriod} onChange={(e) => setEditForm({...editForm, historicalPeriod: e.target.value})}>
                               {eras.map(e => <option key={e} value={e}>{e}</option>)}
                             </select>
                           </div>
                           <div className="col-span-full flex items-center mt-2">
-                            <input type="checkbox" id={`featured-${item._id}`} className="mr-2 accent-museum-gold" checked={editForm.isFeatured} onChange={(e) => setEditForm({...editForm, isFeatured: e.target.checked})} />
+                            <input type="checkbox" id={`featured-${item._id}`} className="mr-2 accent-museum-accent" checked={editForm.isFeatured} onChange={(e) => setEditForm({...editForm, isFeatured: e.target.checked})} />
                             <label htmlFor={`featured-${item._id}`} className="text-sm">Feature on Homepage</label>
                           </div>
                           <div className="col-span-full flex justify-end space-x-3 mt-4">
                             <button type="button" onClick={handleCancelEdit} className="px-4 py-2 text-sm text-white/60 hover:text-white transition">Cancel</button>
-                            <button type="submit" className="bg-museum-gold text-museum-dark px-6 py-2 rounded font-bold hover:bg-yellow-500 transition text-sm">Save Changes</button>
+                            <button type="submit" className="bg-museum-accent text-museum-dark px-6 py-2 rounded font-bold hover:bg-museum-accent-hover transition text-sm">Save Changes</button>
                           </div>
                         </form>
                       </td>
@@ -162,7 +162,7 @@ const AdminDashboard = () => {
                         <td className="p-4">
                           <p className="font-bold text-white mb-1">{item.title}</p>
                           <p className="text-white/50 text-xs line-clamp-2">{item.description}</p>
-                          <p className="text-museum-gold/50 text-xs mt-1 font-mono">File: {item.modelPath.split('/').pop()}</p>
+                          <p className="text-museum-accent/50 text-xs mt-1 font-mono">File: {item.modelPath.split('/').pop()}</p>
                         </td>
                         <td className="p-4">
                           <span className="block text-sm">{item.category}</span>
@@ -170,7 +170,7 @@ const AdminDashboard = () => {
                         </td>
                         <td className="p-4">
                           {item.isFeatured ? (
-                            <span className="flex items-center text-xs bg-museum-gold/20 text-museum-gold px-2 py-1 rounded-full w-max border border-museum-gold/30">
+                            <span className="flex items-center text-xs bg-museum-accent/20 text-museum-accent px-2 py-1 rounded-full w-max border border-museum-accent/30">
                               <Star className="w-3 h-3 mr-1" /> Featured
                             </span>
                           ) : (
@@ -178,7 +178,7 @@ const AdminDashboard = () => {
                           )}
                         </td>
                         <td className="p-4 text-right">
-                          <button onClick={() => handleEditClick(item)} className="text-museum-gold hover:text-yellow-400 p-2 bg-white/5 rounded transition">
+                          <button onClick={() => handleEditClick(item)} className="text-museum-accent hover:text-museum-accent-hover p-2 bg-white/5 rounded transition">
                             <Edit3 className="w-5 h-5" />
                           </button>
                         </td>

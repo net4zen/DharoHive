@@ -67,7 +67,7 @@ const ArtifactDetails = () => {
   if (loading) {
     return (
       <div className="min-h-screen bg-museum-dark flex justify-center items-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-museum-gold"></div>
+        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-museum-accent"></div>
       </div>
     );
   }
@@ -76,7 +76,7 @@ const ArtifactDetails = () => {
     return (
       <div className="min-h-screen bg-museum-dark text-white pt-24 text-center">
         <h2 className="text-2xl mb-4">Artifact not found</h2>
-        <button onClick={() => navigate('/museum')} className="text-museum-gold hover:underline">
+        <button onClick={() => navigate('/museum')} className="text-museum-accent hover:underline">
           Return to Gallery
         </button>
       </div>
@@ -87,7 +87,7 @@ const ArtifactDetails = () => {
     <div className="bg-museum-dark min-h-screen text-white pt-24 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <button onClick={() => navigate('/museum')} className="flex items-center text-white/60 hover:text-museum-gold transition mb-8">
+        <button onClick={() => navigate('/museum')} className="flex items-center text-white/60 hover:text-museum-accent transition mb-8">
           <ArrowLeft className="w-5 h-5 mr-2" /> Back to Gallery
         </button>
 
@@ -123,14 +123,14 @@ const ArtifactDetails = () => {
 
           {/* Details Column */}
           <div className="flex flex-col justify-center">
-            <h1 className="text-4xl md:text-5xl font-bold text-museum-gold mb-4">{artifact.title}</h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-museum-accent mb-4">{artifact.title}</h1>
             
             <div className="flex flex-wrap gap-4 mb-8 text-sm">
               <span className="flex items-center bg-white/10 px-4 py-2 rounded-full border border-white/5">
-                <Info className="w-4 h-4 mr-2 text-museum-gold" /> {artifact.category}
+                <Info className="w-4 h-4 mr-2 text-museum-accent" /> {artifact.category}
               </span>
               <span className="flex items-center bg-white/10 px-4 py-2 rounded-full border border-white/5">
-                <Calendar className="w-4 h-4 mr-2 text-museum-gold" /> {artifact.historicalPeriod}
+                <Calendar className="w-4 h-4 mr-2 text-museum-accent" /> {artifact.historicalPeriod}
               </span>
             </div>
 
@@ -142,8 +142,8 @@ const ArtifactDetails = () => {
             </div>
             
             {/* Additional meta if needed */}
-            <div className="mt-auto glass-card p-6 border-l-4 border-l-museum-gold">
-              <h4 className="font-semibold text-museum-gold mb-2">Curator's Note</h4>
+            <div className="mt-auto glass-card p-6 border-l-4 border-l-museum-accent">
+              <h4 className="font-semibold text-museum-accent mb-2">Curator's Note</h4>
               <p className="text-white/60 text-sm">
                 This item is part of the DharoHive digital collection. Ensure your device supports WebGL for the optimal 3D viewing experience, and WebXR for Augmented Reality features.
               </p>

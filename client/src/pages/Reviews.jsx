@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useContext } from 'react';
 import api from '../services/api';
 import { AuthContext } from '../context/AuthContext';
+import { Link } from 'react-router-dom';
 import { Star } from 'lucide-react';
 
 const Reviews = () => {
@@ -41,7 +42,7 @@ const Reviews = () => {
   return (
     <div className="bg-museum-dark min-h-screen text-white pt-24 pb-12">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold text-museum-gold mb-2">Visitor Reviews</h1>
+        <h1 className="text-4xl font-bold text-museum-accent mb-2">Visitor Reviews</h1>
         <p className="text-white/60 mb-10">Read what others are saying about their digital museum experience.</p>
 
         {user ? (
@@ -52,13 +53,13 @@ const Reviews = () => {
                 {[1, 2, 3, 4, 5].map(num => (
                   <Star 
                     key={num} 
-                    className={`w-6 h-6 cursor-pointer ${num <= rating ? 'text-museum-gold fill-current' : 'text-white/20'}`}
+                    className={`w-6 h-6 cursor-pointer ${num <= rating ? 'text-museum-accent fill-current' : 'text-white/20'}`}
                     onClick={() => setRating(num)}
                   />
                 ))}
               </div>
               <textarea 
-                className="w-full bg-black/50 border border-white/10 rounded-lg p-3 text-white outline-none focus:border-museum-gold transition mb-4" 
+                className="w-full bg-black/50 border border-white/10 rounded-lg p-3 text-white outline-none focus:border-museum-accent transition mb-4" 
                 rows="3" 
                 placeholder="Share your experience..."
                 value={newReview}
@@ -70,19 +71,19 @@ const Reviews = () => {
           </div>
         ) : (
           <div className="bg-white/5 p-4 rounded-xl border border-white/10 mb-10 text-center text-sm text-white/60">
-            Please <a href="/login" className="text-museum-gold hover:underline">log in</a> to leave a review.
+            Please <Link to="/login" className="text-museum-accent hover:underline">log in</Link> to leave a review.
           </div>
         )}
 
         {loading ? (
-          <div className="flex justify-center"><div className="animate-spin rounded-full h-8 w-8 border-b-2 border-museum-gold"></div></div>
+          <div className="flex justify-center"><div className="animate-spin rounded-full h-8 w-8 border-b-2 border-museum-accent"></div></div>
         ) : (
           <div className="space-y-4">
             {reviews.map(rev => (
               <div key={rev._id} className="glass-card p-6 rounded-2xl">
                 <div className="flex justify-between items-start mb-2">
                   <h4 className="font-bold text-white">{rev.username}</h4>
-                  <div className="flex text-museum-gold">
+                  <div className="flex text-museum-accent">
                     {[...Array(rev.rating)].map((_, i) => <Star key={i} className="w-4 h-4 fill-current" />)}
                   </div>
                 </div>

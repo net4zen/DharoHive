@@ -28,19 +28,19 @@ const Profile = () => {
   return (
     <div className="min-h-screen bg-museum-dark pt-24 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-3xl font-bold text-museum-gold mb-8">My Profile</h1>
+        <h1 className="text-3xl font-bold text-museum-accent mb-8">My Profile</h1>
         
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div className="lg:col-span-1">
             <div className="glass-card p-8 rounded-2xl">
               <div className="flex flex-col items-center mb-8">
-                <div className="w-24 h-24 bg-museum-gold rounded-full flex items-center justify-center text-museum-dark text-4xl font-bold uppercase mb-4">
+                <div className="w-24 h-24 bg-museum-accent rounded-full flex items-center justify-center text-museum-dark text-4xl font-bold uppercase mb-4">
                   {user?.name?.charAt(0)}
                 </div>
                 <div className="text-center">
                   <h2 className="text-2xl font-bold text-white">{user?.name}</h2>
                   <div className="flex items-center justify-center text-white/60 mt-2">
-                    <Shield className="w-4 h-4 mr-1 text-museum-gold" />
+                    <Shield className="w-4 h-4 mr-1 text-museum-accent" />
                     <span className="capitalize">{user?.role}</span>
                   </div>
                 </div>
@@ -48,7 +48,7 @@ const Profile = () => {
               
               <div className="space-y-6 border-t border-white/10 pt-6">
                 <div className="flex items-center">
-                  <User className="w-5 h-5 text-museum-gold mr-4" />
+                  <User className="w-5 h-5 text-museum-accent mr-4" />
                   <div>
                     <p className="text-sm text-white/50">Full Name</p>
                     <p className="text-white">{user?.name}</p>
@@ -56,7 +56,7 @@ const Profile = () => {
                 </div>
                 
                 <div className="flex items-center">
-                  <Mail className="w-5 h-5 text-museum-gold mr-4" />
+                  <Mail className="w-5 h-5 text-museum-accent mr-4" />
                   <div>
                     <p className="text-sm text-white/50">Email Address</p>
                     <p className="text-white">{user?.email}</p>
@@ -68,11 +68,11 @@ const Profile = () => {
 
           <div className="lg:col-span-2">
             <h2 className="text-2xl font-bold text-white mb-6 flex items-center">
-              <Heart className="w-6 h-6 mr-2 text-museum-gold fill-current" /> My Collection
+              <Heart className="w-6 h-6 mr-2 text-museum-accent fill-current" /> My Collection
             </h2>
             
             {loading ? (
-              <div className="flex justify-center py-12"><div className="animate-spin rounded-full h-8 w-8 border-b-2 border-museum-gold"></div></div>
+              <div className="flex justify-center py-12"><div className="animate-spin rounded-full h-8 w-8 border-b-2 border-museum-accent"></div></div>
             ) : favorites.length > 0 ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {favorites.map((artifact) => (
@@ -85,13 +85,13 @@ const Profile = () => {
                         onError={(e) => { e.target.src = '/placeholder.png' }}
                       />
                       <div className="absolute top-3 right-3 bg-museum-dark/80 backdrop-blur p-1.5 rounded-full border border-white/10">
-                        <Box className="w-4 h-4 text-museum-gold" />
+                        <Box className="w-4 h-4 text-museum-accent" />
                       </div>
                     </div>
                     <div className="p-5 flex-grow flex flex-col">
                       <h3 className="text-lg font-bold mb-1 truncate">{artifact.title}</h3>
                       <p className="text-white/50 text-xs mb-4">{artifact.category}</p>
-                      <span className="text-museum-gold text-sm font-semibold hover:underline mt-auto">View Details →</span>
+                      <span className="text-museum-accent text-sm font-semibold hover:underline mt-auto">View Details →</span>
                     </div>
                   </Link>
                 ))}

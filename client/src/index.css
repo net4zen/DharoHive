@@ -4,7 +4,9 @@
 
 @layer base {
   body {
-    @apply bg-museum-dark text-museum-light font-sans antialiased;
+    background-color: theme('colors.museum-dark');
+    color: theme('colors.museum-light');
+    @apply font-sans antialiased;
   }
 }
 
@@ -14,10 +16,22 @@
   }
   
   .btn-primary {
-    @apply bg-museum-gold text-museum-dark px-6 py-2 rounded-full font-semibold hover:bg-yellow-500 transition-colors duration-300;
+    background-color: theme('colors.museum-accent');
+    color: theme('colors.museum-dark');
+    @apply px-6 py-2 rounded-full font-semibold transition-colors duration-300;
+  }
+  .btn-primary:hover {
+    background-color: theme('colors.museum-accent-hover');
   }
 
   .btn-secondary {
-    @apply bg-transparent border border-museum-gold text-museum-gold px-6 py-2 rounded-full font-semibold hover:bg-museum-gold/10 transition-colors duration-300;
+    background-color: transparent;
+    border: 1px solid theme('colors.museum-accent');
+    color: theme('colors.museum-accent');
+    @apply px-6 py-2 rounded-full font-semibold transition-colors duration-300;
+  }
+  .btn-secondary:hover {
+    background-color: theme('colors.museum-accent');
+    color: theme('colors.museum-dark');
   }
 }

@@ -23,11 +23,11 @@ const Events = () => {
   return (
     <div className="bg-museum-dark min-h-screen text-white pt-24 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold text-museum-gold mb-2">Upcoming Events</h1>
+        <h1 className="text-4xl font-bold text-museum-accent mb-2">Upcoming Events</h1>
         <p className="text-white/60 mb-10">Discover exhibitions, guided tours, and special events.</p>
 
         {loading ? (
-          <div className="flex justify-center"><div className="animate-spin rounded-full h-8 w-8 border-b-2 border-museum-gold"></div></div>
+          <div className="flex justify-center"><div className="animate-spin rounded-full h-8 w-8 border-b-2 border-museum-accent"></div></div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {events.map(event => (
@@ -39,7 +39,7 @@ const Events = () => {
                     className="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500"
                     onError={(e) => { e.target.src = '/placeholder.png' }}
                   />
-                  <div className="absolute top-4 left-4 bg-museum-gold text-museum-dark px-3 py-1 rounded-full text-xs font-bold flex items-center">
+                  <div className="absolute top-4 left-4 bg-museum-accent text-museum-dark px-3 py-1 rounded-full text-xs font-bold flex items-center">
                     <Calendar className="w-3 h-3 mr-1" />
                     {new Date(event.date).toLocaleDateString()}
                   </div>
@@ -47,7 +47,7 @@ const Events = () => {
                 <div className="p-6">
                   <h3 className="text-xl font-bold mb-2">{event.title}</h3>
                   <p className="text-white/60 text-sm mb-4 line-clamp-3">{event.description}</p>
-                  <button className="text-museum-gold font-semibold hover:underline text-sm">Book Tickets →</button>
+                  <button className="text-museum-accent font-semibold hover:underline text-sm">Book Tickets →</button>
                 </div>
               </div>
             ))}

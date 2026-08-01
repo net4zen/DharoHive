@@ -28,7 +28,7 @@ const Login = () => {
     <div className="min-h-screen bg-museum-dark flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-md w-full space-y-8 glass-card p-10">
         <div className="flex flex-col items-center">
-          <Landmark className="w-12 h-12 text-museum-gold mb-4" />
+          <Landmark className="w-12 h-12 text-museum-accent mb-4" />
           <h2 className="text-center text-3xl font-extrabold text-white">Sign in to your account</h2>
         </div>
         
@@ -41,7 +41,7 @@ const Login = () => {
               <input
                 type="email"
                 required
-                className="appearance-none rounded-lg relative block w-full px-3 py-3 border border-white/20 bg-black/50 text-white focus:outline-none focus:ring-museum-gold focus:border-museum-gold focus:z-10 sm:text-sm"
+                className="appearance-none rounded-lg relative block w-full px-3 py-3 border border-white/20 bg-black/50 text-white focus:outline-none focus:ring-museum-accent focus:border-museum-accent focus:z-10 sm:text-sm"
                 placeholder="Email address"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
@@ -52,7 +52,7 @@ const Login = () => {
               <input
                 type="password"
                 required
-                className="appearance-none rounded-lg relative block w-full px-3 py-3 border border-white/20 bg-black/50 text-white focus:outline-none focus:ring-museum-gold focus:border-museum-gold focus:z-10 sm:text-sm"
+                className="appearance-none rounded-lg relative block w-full px-3 py-3 border border-white/20 bg-black/50 text-white focus:outline-none focus:ring-museum-accent focus:border-museum-accent focus:z-10 sm:text-sm"
                 placeholder="Password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
@@ -63,7 +63,7 @@ const Login = () => {
           <div>
             <button
               type="submit"
-              className="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-md text-museum-dark bg-museum-gold hover:bg-yellow-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-museum-gold transition"
+              className="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-md text-museum-dark bg-museum-accent hover:bg-museum-accent-hover focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-museum-accent transition"
             >
               Sign in
             </button>
@@ -72,7 +72,7 @@ const Login = () => {
         
         <div className="text-center mt-4">
           <span className="text-white/60">Don't have an account? </span>
-          <Link to="/register" className="text-museum-gold hover:underline">Register here</Link>
+          <Link to="/register" className="text-museum-accent hover:underline">Register here</Link>
         </div>
       </div>
     </div>

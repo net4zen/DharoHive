@@ -4,11 +4,11 @@ const About = () => {
   return (
     <div className="bg-museum-dark min-h-screen text-white pt-24 pb-12">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold text-museum-gold mb-6">About DharoHive</h1>
+        <h1 className="text-4xl font-bold text-museum-accent mb-6">About DharoHive</h1>
         
         <div className="glass-card p-8 rounded-3xl space-y-6 text-lg text-white/80 leading-relaxed">
           <p>
-            Welcome to <strong className="text-museum-gold">DharoHive</strong>, the world's premier digital museum designed for the modern age. Our mission is to democratize access to history by preserving and presenting the world's most valuable artifacts in stunning 3D and Augmented Reality.
+            Welcome to <strong className="text-museum-accent">DharoHive</strong>, the world's premier digital museum designed for the modern age. Our mission is to democratize access to history by preserving and presenting the world's most valuable artifacts in stunning 3D and Augmented Reality.
           </p>
           
           <h2 className="text-2xl font-bold text-white mt-8 mb-4">Our Vision</h2>

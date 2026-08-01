@@ -7,9 +7,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        'museum-dark': '#0a0a0a',
-        'museum-gold': '#d4af37',
-        'museum-light': '#fdfbf7',
+        'museum-dark': '#130922',
+        'museum-accent': '#8b5cf6',
+        'museum-accent-hover': '#a855f7',
+        'museum-light': '#faf5ff',
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],

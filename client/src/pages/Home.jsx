@@ -28,7 +28,7 @@ const Home = () => {
         
         <div className="z-20 text-center max-w-4xl px-4">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
-            Step Into <span className="text-museum-gold">History</span>
+            Step Into <span className="text-museum-accent">History</span>
           </h1>
           <p className="text-xl md:text-2xl text-white/80 mb-10">
             Experience the world's most fascinating artifacts in stunning 3D and Augmented Reality.
@@ -45,10 +45,10 @@ const Home = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="flex justify-between items-end mb-12">
           <div>
-            <h2 className="text-3xl font-bold text-museum-gold mb-2">Featured Artifacts</h2>
+            <h2 className="text-3xl font-bold text-museum-accent mb-2">Featured Artifacts</h2>
             <p className="text-white/70">Discover our most prized historical treasures.</p>
           </div>
-          <Link to="/museum" className="hidden sm:flex text-museum-gold hover:text-white transition items-center">
+          <Link to="/museum" className="hidden sm:flex text-museum-accent hover:text-white transition items-center">
             View All <ArrowRight className="ml-1 w-4 h-4" />
           </Link>
         </div>
@@ -63,13 +63,13 @@ const Home = () => {
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-4 right-4 bg-museum-dark/80 backdrop-blur p-2 rounded-full border border-white/10">
-                  <Box className="w-5 h-5 text-museum-gold" />
+                  <Box className="w-5 h-5 text-museum-accent" />
                 </div>
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-bold mb-2">{artifact.title}</h3>
                 <p className="text-white/60 text-sm line-clamp-2">{artifact.description}</p>
-                <div className="mt-4 flex justify-between items-center text-xs text-museum-gold">
+                <div className="mt-4 flex justify-between items-center text-xs text-museum-accent">
                   <span>{artifact.category}</span>
                   <span>{artifact.historicalPeriod}</span>
                 </div>
